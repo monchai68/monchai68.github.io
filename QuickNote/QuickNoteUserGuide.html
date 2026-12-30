@@ -404,7 +404,7 @@
     <!-- Header -->
     <div class="header">
         <h1>📝 QuickNote User Manual</h1>
-        <p class="version">Version 2.0.5 | Last Updated: October 2025</p>
+        <p class="version">Version 2.1.0 | Last Updated: December 2026</p>
     </div>
 
     <!-- Navigation -->
@@ -414,6 +414,7 @@
             <a href="#creating-notes">Creating Notes</a>
             <a href="#rich-text-editor">Rich Text Editor</a>
             <a href="#categories">Categories</a>
+            <a href="#todo-list">To-do List</a>
             <a href="#search-filter">Search & Filter</a>
             <a href="#favorites">Favorites</a>
             <a href="#backup-restore">Backup & Restore</a>
@@ -434,6 +435,7 @@
                 <li><a href="#creating-notes">Creating & Managing Notes</a></li>
                 <li><a href="#rich-text-editor">Rich Text Editor</a></li>
                 <li><a href="#categories">Categories & Organization</a></li>
+                <li><a href="#todo-list">To-do List</a></li>
                 <li><a href="#search-filter">Search and Filter</a></li>
                 <li><a href="#favorites">Favorites</a></li>
                 <li><a href="#backup-restore">Backup and Restore</a></li>
@@ -457,7 +459,16 @@
                 <p><strong>Welcome to QuickNote!</strong> This comprehensive guide will help you master all features of the app, from basic note-taking to advanced rich text formatting.</p>
                 
                 <div class="info-box success" style="margin-top: 2rem;">
-                    <strong>✨ What's New in Version 2.0.5</strong>
+                    <strong>✨ What's New in Version 2.1.0</strong>
+                    <ul style="margin-top: 0.5rem; margin-bottom: 1rem;">
+                        <li><strong>To-do List</strong>: Keep track of tasks with details, due dates and a summary of today's progress</li>
+                        <li><strong>Font Setting</strong>: Choose Sarabun (new default), Noto Sans Thai, Poppins or Lato</li>
+                        <li><strong>Tasks in Backups</strong>: Backup and restore now include your to-do list</li>
+                        <li><strong>Better Fit on Android 15 and Later</strong>: Notes, search results and the backup screen are no longer covered by the navigation bar</li>
+                        <li><strong>Clearer Status Bar</strong>: Clock and battery icons are now easy to see in light mode</li>
+                        <li><strong>Updated Text Editor</strong>: The rich text editor has been updated to a newer version</li>
+                    </ul>
+                    <strong>Added in Version 2.0.5</strong>
                     <ul style="margin-top: 0.5rem; margin-bottom: 0;">
                         <li><strong>Settings Screen</strong>: New dedicated settings with Hide Toolbar and Dark Mode options</li>
                         <li><strong>Dark Mode</strong>: Complete dark theme for comfortable use in low-light environments</li>
@@ -887,6 +898,43 @@
                 </ol>
             </section>
 
+            <section id="todo-list">
+                <h2>☑️ To-do List</h2>
+                <p>Keep track of tasks separately from your notes. The to-do screen is in Thai; the Thai labels are shown in brackets below.</p>
+
+                <h3>Opening the To-do List</h3>
+                <ol>
+                    <li>On the Notes screen, tap the <strong>⋯</strong> menu in the top right</li>
+                    <li>Select <strong>To-do list</strong></li>
+                </ol>
+
+                <h3>Adding a Task</h3>
+                <ol>
+                    <li>Tap <strong>Add task</strong> (เพิ่มงาน)</li>
+                    <li>Enter a <strong>task name</strong> (ชื่องาน), up to 120 characters</li>
+                    <li>Optionally add <strong>details</strong> (รายละเอียด) and a <strong>due date</strong> (กำหนดวัน)</li>
+                    <li>Tap <strong>Add task</strong> (เพิ่มงาน) to save</li>
+                </ol>
+
+                <h3>Managing Tasks</h3>
+                <ul>
+                    <li><strong>Complete</strong>: Tap the circle next to a task. Tap it again to undo</li>
+                    <li><strong>Edit</strong>: Tap the task, or tap <strong>⋮</strong> → <strong>Edit</strong> (แก้ไข)</li>
+                    <li><strong>Delete</strong>: Tap <strong>⋮</strong> → <strong>Delete</strong> (ลบ), then confirm. Deleted tasks cannot be recovered without a backup</li>
+                </ul>
+
+                <h3>Filtering Tasks</h3>
+                <ul>
+                    <li><strong>All</strong> (ทั้งหมด): Every unfinished task</li>
+                    <li><strong>Today</strong> (วันนี้): Tasks due today, plus overdue tasks shown in red</li>
+                    <li><strong>Upcoming</strong> (ถัดไป): Tasks due after today</li>
+                    <li><strong>Completed</strong> (เสร็จแล้ว): Finished tasks</li>
+                </ul>
+                <div class="info-box note">
+                    <strong>Note:</strong> QuickNote does not send reminders or notifications for due dates.
+                </div>
+            </section>
+
             <section id="search-filter">
                 <h2>🔍 Search and Filter</h2>
                 
@@ -968,8 +1016,8 @@
                 <h3>Understanding Backup Files</h3>
                 <ul>
                     <li><strong>Format</strong>: JSON file with <code>.backup</code> extension</li>
-                    <li><strong>Contents</strong>: All notes, categories, and metadata</li>
-                    <li><strong>Schema Version</strong>: Tracks database version (currently v6)</li>
+                    <li><strong>Contents</strong>: All notes, categories, to-do tasks, and metadata</li>
+                    <li><strong>Schema Version</strong>: Tracks database version (currently v8)</li>
                     <li><strong>Compatibility</strong>: Backward compatible with older backups</li>
                 </ul>
 
@@ -978,7 +1026,7 @@
                 <h4>Method 1: Save to Device</h4>
                 <ol>
                     <li>Open <strong>Backup Screen</strong>: Tap <strong>Menu</strong> → <strong>Backup & Restore</strong></li>
-                    <li><strong>Create Backup</strong>: Tap <strong>Backup</strong> → <strong>Save notes to device storage</strong></li>
+                    <li><strong>Create Backup</strong>: Tap <strong>Backup</strong> → <strong>Save notes and to-do items to device storage</strong></li>
                     <li><strong>Choose Location</strong>: Native file picker opens. Navigate to desired folder. Filename suggestion: <code>quicknote.backup</code></li>
                     <li><strong>Confirmation</strong>: Green snackbar: "Backup saved successfully!"</li>
                 </ol>
@@ -999,13 +1047,13 @@
                     <li>Open <strong>Backup Screen</strong>: Tap <strong>Menu</strong> → <strong>Backup & Restore</strong></li>
                     <li><strong>Start Restore</strong>: Tap <strong>Restore (merge)</strong> → <strong>Add backup data to existing notes</strong></li>
                     <li><strong>Select Backup File</strong>: File picker opens. Browse to your <code>.backup</code> file</li>
-                    <li><strong>Import Process</strong>: Notes and categories import. <strong>Duplicates:</strong> Existing IDs are skipped. <strong>New items:</strong> Added to database</li>
-                    <li><strong>Completion</strong>: Snackbar: "Restore completed (merge)." Status shows: "Restored: X notes, Y categories"</li>
+                    <li><strong>Import Process</strong>: Notes, categories and to-do tasks import. <strong>Duplicates:</strong> Existing IDs are skipped. <strong>New items:</strong> Added to database</li>
+                    <li><strong>Completion</strong>: Snackbar: "Restore completed (merge)." Status shows: "Restored: X notes, Y categories, Z to-do items"</li>
                 </ol>
 
                 <h4>Method 2: Restore (Replace)</h4>
                 <div class="info-box warning">
-                    <strong>⚠️ Warning:</strong> This will delete all existing notes and categories before importing!
+                    <strong>⚠️ Warning:</strong> This will delete all existing notes and categories before importing! Existing to-do tasks are also deleted if the backup contains to-do data. Backups made before version 2.1.0 leave your tasks unchanged.
                 </div>
                 <p><strong>Use When:</strong> You want to completely replace all data with backup (destructive!)</p>
                 <ol>
@@ -1013,7 +1061,7 @@
                     <li><strong>Start Replace</strong>: Tap <strong>Restore (replace)</strong> → <strong>Replace all notes with backup data</strong></li>
                     <li><strong>Confirm Action</strong>: Warning dialog appears. Tap <strong>Yes, replace</strong> to proceed</li>
                     <li><strong>Select Backup File</strong>: Choose <code>.backup</code> file</li>
-                    <li><strong>Import Process</strong>: All existing notes deleted, all categories deleted (except defaults), backup data imported fresh</li>
+                    <li><strong>Import Process</strong>: All existing notes deleted, all categories deleted (except defaults), to-do tasks replaced if the backup contains them, backup data imported fresh</li>
                 </ol>
 
                 <h3>Backup Best Practices</h3>
@@ -1036,18 +1084,23 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>v3, v4, v5 (older)</td>
-                            <td>v6 (current)</td>
-                            <td>✅ Works perfectly (plain text)</td>
+                            <td>v3 to v5 (older)</td>
+                            <td>v8 (current)</td>
+                            <td>✅ Works (plain text notes, no to-do tasks)</td>
                         </tr>
                         <tr>
-                            <td>v6 (current)</td>
-                            <td>v6 (current)</td>
-                            <td>✅ Perfect match (with Rich Text)</td>
+                            <td>v6, v7 (older)</td>
+                            <td>v8 (current)</td>
+                            <td>✅ Works (with Rich Text, no to-do tasks)</td>
                         </tr>
                         <tr>
-                            <td>v7+ (future)</td>
-                            <td>v6 (current)</td>
+                            <td>v8 (current)</td>
+                            <td>v8 (current)</td>
+                            <td>✅ Perfect match (with Rich Text and to-do tasks)</td>
+                        </tr>
+                        <tr>
+                            <td>v9+ (future)</td>
+                            <td>v8 (current)</td>
                             <td>⚠️ Warning shown, user decides</td>
                         </tr>
                     </tbody>
@@ -1106,8 +1159,8 @@
                 
                 <h3>Accessing Settings</h3>
                 <ol>
-                    <li>Tap <strong>Menu</strong> (☰) in the app bar</li>
-                    <li>Select <strong>Settings...</strong></li>
+                    <li>On the Notes screen, tap the <strong>⋯</strong> menu in the top right</li>
+                    <li>Select <strong>Settings</strong></li>
                 </ol>
 
                 <h3>Settings Options</h3>
@@ -1135,6 +1188,16 @@
                         </ul>
                     </li>
                     <li><strong>Persistence</strong>: Your theme choice is saved and restored when you restart the app</li>
+                </ul>
+
+                <h4>Font</h4>
+                <ul>
+                    <li><strong>Purpose</strong>: Change the font used across the app</li>
+                    <li><strong>Location</strong>: Settings → Font</li>
+                    <li><strong>Options</strong>: Sarabun, Noto Sans Thai, Poppins, Lato. Each option shows a preview</li>
+                    <li><strong>Default</strong>: Sarabun. Versions before 2.1.0 used Noto Sans Thai, so choose it to get the previous look back</li>
+                    <li><strong>Thai text</strong>: Poppins and Lato have no Thai characters, so Thai text is shown in Sarabun</li>
+                    <li><strong>Offline</strong>: All fonts are included in the app, no internet needed</li>
                 </ul>
 
                 <h3>View Options</h3>
@@ -1323,7 +1386,7 @@
 
                 <div class="faq-item">
                     <h4>Q: Does QuickNote have a dark mode?</h4>
-                    <p><strong>A:</strong> Yes! Go to Settings (Menu → Settings...) and enable the Dark Mode switch. The entire app will switch to a dark theme with black backgrounds and white text. Your choice is saved.</p>
+                    <p><strong>A:</strong> Yes! Go to Settings (⋯ menu → Settings) and enable the Dark Mode switch. The entire app will switch to a dark theme with black backgrounds and white text. Your choice is saved.</p>
                 </div>
 
                 <div class="faq-item">
@@ -1333,7 +1396,12 @@
 
                 <div class="faq-item">
                     <h4>Q: Will my settings be saved when I close the app?</h4>
-                    <p><strong>A:</strong> Yes! All settings (Dark Mode, Hide Toolbar) are saved automatically and will be restored when you restart QuickNote.</p>
+                    <p><strong>A:</strong> Yes! All settings (Dark Mode, Hide Toolbar, Font) are saved automatically and will be restored when you restart QuickNote.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Q: Why did the font change after updating to 2.1.0?</h4>
+                    <p><strong>A:</strong> Sarabun is the new default font. To go back, open Settings → Font and choose Noto Sans Thai.</p>
                 </div>
 
                 <div class="faq-item">
@@ -1370,7 +1438,7 @@
                     <strong>Thank you for using QuickNote! 📝✨</strong>
                 </p>
                 <p style="text-align: center; color: var(--text-secondary);">
-                    <em>Last updated: October 5, 2025 | Manual version: 1.1.0 | App version: 1.1.0 (Schema v6)</em>
+                    <em>Last updated: December 29, 2026 | Manual version: 1.1.0 | App version: 2.1.0 (Schema v8)</em>
                 </p>
             </section>
         </main>
