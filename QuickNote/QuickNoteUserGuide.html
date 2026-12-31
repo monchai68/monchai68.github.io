@@ -404,7 +404,7 @@
     <!-- Header -->
     <div class="header">
         <h1>📝 QuickNote User Manual</h1>
-        <p class="version">Version 2.1.0 | Last Updated: December 2026</p>
+        <p class="version">Version 2.2.0 | Last Updated: December 2026</p>
     </div>
 
     <!-- Navigation -->
@@ -459,7 +459,14 @@
                 <p><strong>Welcome to QuickNote!</strong> This comprehensive guide will help you master all features of the app, from basic note-taking to advanced rich text formatting.</p>
                 
                 <div class="info-box success" style="margin-top: 2rem;">
-                    <strong>✨ What's New in Version 2.1.0</strong>
+                    <strong>✨ What's New in Version 2.2.0</strong>
+                    <ul style="margin-top: 0.5rem; margin-bottom: 1rem;">
+                        <li><strong>Toolbar at the Bottom</strong>: The formatting toolbar now sits above the keyboard, with numeric font sizes</li>
+                        <li><strong>Text Zoom</strong>: Make all note text larger or smaller with the buttons in the app bar</li>
+                        <li><strong>Line Spacing</strong>: Adjust the spacing in small steps for all notes</li>
+                        <li><strong>To-do List in English</strong>: Shown in Thai on Thai devices and in English on all others</li>
+                    </ul>
+                    <strong>Added in Version 2.1.0</strong>
                     <ul style="margin-top: 0.5rem; margin-bottom: 1rem;">
                         <li><strong>To-do List</strong>: Keep track of tasks with details, due dates and a summary of today's progress</li>
                         <li><strong>Font Setting</strong>: Choose Sarabun (new default), Noto Sans Thai, Poppins or Lato</li>
@@ -654,25 +661,42 @@
                     <strong>✨ New Feature!</strong> QuickNote now includes a powerful rich text editor with formatting toolbar.
                 </div>
 
-                <h3>Showing/Hiding the Toolbar</h3>
-                <ol>
-                    <li><strong>Toggle Toolbar Visibility</strong>
-                        <ul>
-                            <li>Tap the <strong>Text Format</strong> icon (Aa) in the app bar</li>
-                            <li>Icon turns <strong>blue</strong> when toolbar is visible</li>
-                            <li>Icon is <strong>black</strong> when toolbar is hidden</li>
-                        </ul>
-                    </li>
-                    <li><strong>Toolbar Animation</strong>
-                        <ul>
-                            <li>Toolbar slides in/out with smooth animation</li>
-                            <li>Provides more screen space when hidden</li>
-                        </ul>
-                    </li>
-                </ol>
+                <h3>Toolbar Location</h3>
+                <ul>
+                    <li>The toolbar is a single row at the bottom of the editor</li>
+                    <li>When the keyboard is open, the toolbar sits directly above it</li>
+                    <li><strong>Swipe left or right</strong> on the toolbar to reach all of the buttons</li>
+                </ul>
 
-                <h3>Text Formatting (Row 1)</h3>
-                
+                <h3>Showing/Hiding the Toolbar</h3>
+                <ul>
+                    <li>Tap the <strong>Toolbar</strong> icon (a small square with an arrow) in the app bar</li>
+                    <li>Icon is <strong>filled blue</strong> when the toolbar is visible</li>
+                    <li>Icon is <strong>outlined</strong> when the toolbar is hidden</li>
+                    <li>Hiding the toolbar gives you more space for writing</li>
+                </ul>
+
+                <h3>Zooming the Note Text (New! ✨)</h3>
+                <ul>
+                    <li>Tap the <strong>zoom in</strong> or <strong>zoom out</strong> icon in the app bar at the top to make all text in the note 1 point larger or smaller</li>
+                    <li>This only changes how notes look on your screen, not the font sizes saved in the note</li>
+                    <li>The setting applies to every note and is remembered</li>
+                </ul>
+
+                <h3>Adjusting Line Spacing (New! ✨)</h3>
+                <ol>
+                    <li>Tap the <strong>Line Spacing</strong> icon in the toolbar to open the adjustment bar above it</li>
+                    <li>Tap <strong>−</strong> or <strong>+</strong> to change the spacing in small steps, or drag the slider (1.00 to 2.50)</li>
+                    <li>Tap the <strong>Reset</strong> icon to return to the normal spacing (1.15)</li>
+                    <li>Tap the <strong>Line Spacing</strong> icon again to close the bar</li>
+                </ol>
+                <ul>
+                    <li>This only changes how notes look on your screen, not the content saved in the note</li>
+                    <li>The setting applies to every note and is remembered</li>
+                </ul>
+
+                <h3>Text Formatting</h3>
+
                 <h4>Bold Text</h4>
                 <ol>
                     <li>Select text you want to make bold</li>
@@ -697,35 +721,44 @@
                     <li>Tap again to remove underline</li>
                 </ol>
 
-                <h4>Font Size</h4>
+                <h4>Font Size (Updated! ✨)</h4>
+                <p>Font size is shown as a number. The default is 16.</p>
+                <p><strong>Adjust step by step:</strong></p>
                 <ol>
-                    <li>Place cursor or select text</li>
-                    <li>Tap the <strong>Font Size</strong> (A+) button repeatedly to cycle:
-                        <ul>
-                            <li>Normal size (default)</li>
-                            <li>Large size</li>
-                            <li>Huge size</li>
-                            <li>Back to normal</li>
-                        </ul>
-                    </li>
-                    <li>Size applies to selected text or new typing</li>
+                    <li>Select (highlight) the text</li>
+                    <li>Tap <strong>A+</strong> to increase or <strong>A−</strong> to decrease the size by 1</li>
+                    <li>The text stays selected, so you can keep tapping until it looks right</li>
                 </ol>
+                <p><strong>Choose an exact size:</strong></p>
+                <ol>
+                    <li>Select the text</li>
+                    <li>Tap the <strong>size number</strong> between A− and A+</li>
+                    <li>Pick a size from 8 to 72 in the dropdown</li>
+                </ol>
+
+                <div class="info-box note">
+                    <strong>💡 Tips:</strong>
+                    <ul>
+                        <li>With nothing selected, the new size applies to what you type next</li>
+                        <li>If the selected text has several sizes, the number shows <strong>–</strong>. A− and A+ change each part by 1 from its own size, while the dropdown sets all of it to one size</li>
+                        <li>A− and A+ can go beyond the dropdown list, from 6 to 96</li>
+                        <li>Notes made with the old Small, Large and Huge sizes look the same as before. They now show as 10, 18 and 22</li>
+                    </ul>
+                </div>
 
                 <h4>Font Family (New! ✨)</h4>
                 <ol>
                     <li>Place cursor or select text</li>
-                    <li>Tap the <strong>Font Family</strong> (dropdown) button</li>
+                    <li>Tap the <strong>Font Family</strong> button</li>
                     <li>Choose from available fonts:
                         <ul>
-                            <li><strong>System Default</strong>: Uses device's default font</li>
-                            <li><strong>Sans Serif</strong>: Clean, modern font (Arial, Helvetica)</li>
-                            <li><strong>Serif</strong>: Traditional font with decorative strokes (Times New Roman)</li>
-                            <li><strong>Monospace</strong>: Fixed-width font for code (Courier)</li>
-                            <li><strong>Cursive</strong>: Handwriting-style font</li>
+                            <li><strong>Default</strong>: Removes the chosen font and goes back to the app font</li>
+                            <li><strong>Sans Serif</strong>: Clean, modern font</li>
+                            <li><strong>Serif</strong>: Traditional font with decorative strokes</li>
+                            <li><strong>Monospace</strong>: Fixed-width font for code</li>
                         </ul>
                     </li>
                     <li>Selected font applies immediately</li>
-                    <li>Choose "Clear" to reset to default font</li>
                 </ol>
 
                 <div class="info-box note">
@@ -741,10 +774,17 @@
                 <h4>Font Color</h4>
                 <ol>
                     <li>Select text to colorize</li>
-                    <li>Tap the <strong>Color</strong> (palette) button</li>
-                    <li>Choose from preset colors in the dialog: Red, Blue, Green, Orange, Purple, Pink</li>
-                    <li>Tap <strong>Clear</strong> to remove color</li>
+                    <li>Tap the <strong>Text Color</strong> button</li>
+                    <li>Choose one of the preset colors in the dialog</li>
                     <li>Tap <strong>Cancel</strong> to close without changes</li>
+                </ol>
+                <p><strong>Note:</strong> The color dialog opens only when text is selected.</p>
+
+                <h4>Indent Text</h4>
+                <ol>
+                    <li>Place cursor in a paragraph</li>
+                    <li>Tap <strong>Increase Indent</strong> to move it right (up to 5 levels)</li>
+                    <li>Tap <strong>Decrease Indent</strong> to move it back</li>
                 </ol>
 
                 <h3>Lists and Structure</h3>
@@ -900,7 +940,7 @@
 
             <section id="todo-list">
                 <h2>☑️ To-do List</h2>
-                <p>Keep track of tasks separately from your notes. The to-do screen is in Thai; the Thai labels are shown in brackets below.</p>
+                <p>Keep track of tasks separately from your notes. The to-do screen follows your device language: Thai on Thai devices, English on all others. The Thai labels are shown in brackets below.</p>
 
                 <h3>Opening the To-do List</h3>
                 <ol>
@@ -1242,7 +1282,7 @@
                 <p><strong>Problem:</strong> Rich text formatting not working</p>
                 <p><strong>Solution:</strong></p>
                 <ol>
-                    <li>Ensure toolbar is visible (tap Aa icon)</li>
+                    <li>Ensure toolbar is visible (tap the toolbar icon in the app bar)</li>
                     <li>Select text before applying formatting</li>
                     <li>Try restarting the app</li>
                 </ol>
@@ -1438,7 +1478,7 @@
                     <strong>Thank you for using QuickNote! 📝✨</strong>
                 </p>
                 <p style="text-align: center; color: var(--text-secondary);">
-                    <em>Last updated: December 29, 2026 | Manual version: 1.1.0 | App version: 2.1.0 (Schema v8)</em>
+                    <em>Last updated: December 31, 2026 | Manual version: 1.1.0 | App version: 2.2.0 (Schema v8)</em>
                 </p>
             </section>
         </main>
