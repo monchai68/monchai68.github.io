@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for the QuickNote note-taking app">
+    <title>QuickNote Privacy Policy</title>
+    <style>
+        :root { --text: #212121; --soft: #5f5f5f; --bg: #fafafa; --card: #fff; --line: #e0e0e0; --accent: #5E35B1; }
+        @media (prefers-color-scheme: dark) {
+            :root { --text: #e8e8e8; --soft: #b0b0b0; --bg: #121212; --card: #1e1e1e; --line: #3a3a3a; --accent: #B39DDB; }
+        }
+        body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Thai', Arial, sans-serif; }
+        main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+        h1 { line-height: 1.25; margin: 0; }
+        h2 { margin-top: 2.25rem; line-height: 1.35; }
+        a { color: var(--accent); }
+        .soft { color: var(--soft); }
+        .summary { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.25rem 1.25rem; }
+        li { margin: 0.4rem 0; }
+        hr { border: 0; border-top: 1px solid var(--line); margin: 3.5rem 0; }
+    </style>
+</head>
+<body>
+<main>
+    <p><a href="#en">English</a> · <a href="#th">ภาษาไทย</a></p>
+
+    <article id="en">
+        <h1>QuickNote Privacy Policy</h1>
+        <p class="soft">Last updated: January 1, 2027</p>
+        <p>This policy covers the QuickNote app for Android (<code>com.quicknote.notepad.app</code>). "We" means the developer of QuickNote.</p>
+
+        <div class="summary">
+            <ul>
+                <li>We do not receive your notes, your files or any personal information through the app. We have no server for the app.</li>
+                <li>The app has no ads, no analytics and no QuickNote account.</li>
+                <li>Cloud Sync is optional. If you turn it on, your notes go from your device to your own Google Drive or WebDAV server.</li>
+            </ul>
+        </div>
+
+        <h2>What is stored on your device</h2>
+        <p>Your notes, images, categories, to-do tasks, MarkDown notes and settings are stored in the app's private storage on your device. They are not encrypted by QuickNote, so protect your device with a screen lock.</p>
+        <p>If backup is turned on in your Android settings, Android may include the app's data in the device backup in your Google account. Google manages that backup, and you can turn it off in the Android settings.</p>
+
+        <h2>Cloud Sync (optional)</h2>
+        <p>Nothing is synced until you connect an account yourself. The app then sends the following to the storage you chose, and receives it on your other devices:</p>
+        <ul>
+            <li>Notes and their images, categories, to-do tasks, and MarkDown notes with their images and bookmarks</li>
+            <li>Times of changes, a record of deleted items, and a random number for each device, so that changes can be merged</li>
+        </ul>
+        <p>We cannot see this data. QuickNote does not encrypt it, so people who manage the storage may be able to read it.</p>
+
+        <h3>Google Drive</h3>
+        <ul>
+            <li><strong>Access</strong>: The app asks for permission to use only its own hidden folder in your Google Drive (<code>drive.appdata</code>). It cannot see your other files.</li>
+            <li><strong>Google account</strong>: The app reads the email address of the account you connect. It is stored only on your device, to show which account is connected and to use the same one again. If you switch accounts, the earlier addresses are also kept on your device until you disconnect. The app never sees your Google password.</li>
+            <li><strong>Use</strong>: Data from your Google account is used only for Cloud Sync. It is not sold, not used for advertising, not read by us, and not passed to anyone else.</li>
+            <li><strong>Transfer</strong>: Connections to Google are encrypted (HTTPS). Google handles the stored data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+        </ul>
+        <p>QuickNote's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+        <h3>WebDAV</h3>
+        <ul>
+            <li>The server address and user name are stored on your device. The password is stored encrypted on your device. They are sent only to your server.</li>
+            <li>The connection is encrypted if the address starts with <code>https://</code>. If you choose an <code>http://</code> address, others on the network may be able to read your password and notes. The app warns you about this.</li>
+            <li>Whoever runs the server is responsible for the data stored there.</li>
+        </ul>
+
+        <h2>Buying Cloud Sync</h2>
+        <p>Google Play handles the payment. We do not receive your card details. The app asks Google Play whether you bought Cloud Sync and remembers the answer on your device. Like every seller on Google Play, we can see order information that Google provides in our developer account, such as the order number, date, price and country.</p>
+
+        <h2>Other connections</h2>
+        <ul>
+            <li><strong>Web images and links</strong>: If a note contains an image from the web, the app loads it from that website. Links open in your browser. Those websites can see your IP address, as with any visit.</li>
+            <li><strong>Sharing and backup files</strong>: When you share a note or save a backup file, it goes to the app or place you choose. Backup files are not encrypted.</li>
+            <li><strong>Images and files</strong>: The app only gets the images and files you pick.</li>
+            <li><strong>Google Play statistics</strong>: If your device is set to share usage and diagnostics with Google, Google may show us crash reports and statistics that do not identify you.</li>
+        </ul>
+
+        <h2>Keeping and deleting data</h2>
+        <ul>
+            <li><strong>On your device</strong>: Data stays until you delete it or uninstall the app. Deleted MarkDown notes are kept in a hidden trash folder on the device until you uninstall the app or clear its data.</li>
+            <li><strong>In Cloud Sync</strong>: When you delete something, the next sync records the deletion. Stored content that is no longer used is removed by a later sync, after at least 30 days. The record of the deletion is kept, and for MarkDown notes it includes the file name.</li>
+            <li><strong>Everything in Google Drive</strong>: On <a href="https://drive.google.com">drive.google.com</a>, open Settings → Manage apps, find QuickNote and delete its hidden app data. You can remove the app's access in your <a href="https://myaccount.google.com/connections">Google Account</a>.</li>
+            <li><strong>Everything on a WebDAV server</strong>: Delete the <code>QuickNote</code> folder on the server.</li>
+        </ul>
+        <p>Disconnect Cloud Sync on all your devices first. Otherwise they upload the data again. We have no copy of your notes, so we cannot delete or restore them for you.</p>
+
+        <h2>Children</h2>
+        <p>QuickNote is a general note-taking app. We do not knowingly collect personal information from anyone, including children.</p>
+
+        <h2>Changes to this policy</h2>
+        <p>We will publish changes on this page and update the date at the top.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about privacy: <a href="mailto:monchai68@gmail.com">monchai68@gmail.com</a>. If you write to us, we use your email address and message only to answer you, and delete them if you ask.</p>
+    </article>
+
+    <hr>
+
+    <article id="th" lang="th">
+        <h1>นโยบายความเป็นส่วนตัวของ QuickNote</h1>
+        <p class="soft">ปรับปรุงล่าสุด: 1 มกราคม 2570</p>
+        <p>นโยบายนี้ใช้กับแอป QuickNote สำหรับ Android (<code>com.quicknote.notepad.app</code>) คำว่า "เรา" หมายถึงผู้พัฒนา QuickNote</p>
+
+        <div class="summary">
+            <ul>
+                <li>เราไม่ได้รับโน้ต ไฟล์ หรือข้อมูลส่วนบุคคลของคุณผ่านแอป และไม่มีเซิร์ฟเวอร์สำหรับแอปนี้</li>
+                <li>แอปไม่มีโฆษณา ไม่มีระบบวิเคราะห์การใช้งาน และไม่มีบัญชี QuickNote</li>
+                <li>Cloud Sync เป็นตัวเลือกเสริม ถ้าเปิดใช้ โน้ตจะส่งจากเครื่องของคุณไปยัง Google Drive หรือเซิร์ฟเวอร์ WebDAV ของคุณเอง</li>
+            </ul>
+        </div>
+
+        <h2>ข้อมูลที่เก็บในเครื่องของคุณ</h2>
+        <p>โน้ต รูปภาพ หมวดหมู่ รายการ To-do, MarkDown notes และการตั้งค่า เก็บอยู่ในพื้นที่ส่วนตัวของแอปในเครื่อง QuickNote ไม่ได้เข้ารหัสข้อมูลนี้ จึงควรตั้งล็อกหน้าจอ</p>
+        <p>ถ้าเปิดการสำรองข้อมูลในการตั้งค่า Android ระบบอาจรวมข้อมูลของแอปไว้ในข้อมูลสำรองของเครื่องในบัญชี Google ของคุณ Google เป็นผู้ดูแลข้อมูลสำรองนั้น และคุณปิดได้ในการตั้งค่า Android</p>
+
+        <h2>Cloud Sync (ไม่บังคับ)</h2>
+        <p>แอปจะไม่ซิงค์จนกว่าคุณจะเชื่อมต่อบัญชีเอง หลังจากนั้นแอปจะส่งข้อมูลต่อไปนี้ไปยังที่เก็บที่คุณเลือก และรับข้อมูลนั้นในเครื่องอื่นของคุณ</p>
+        <ul>
+            <li>โน้ตและรูปภาพในโน้ต หมวดหมู่ รายการ To-do และ MarkDown notes พร้อมรูปภาพและบุ๊กมาร์ก</li>
+            <li>เวลาที่แก้ไข บันทึกว่ารายการใดถูกลบ และหมายเลขสุ่มประจำเครื่อง เพื่อใช้รวมการแก้ไขจากหลายเครื่อง</li>
+        </ul>
+        <p>เรามองไม่เห็นข้อมูลนี้ QuickNote ไม่ได้เข้ารหัสข้อมูล ผู้ดูแลที่เก็บข้อมูลจึงอาจอ่านได้</p>
+
+        <h3>Google Drive</h3>
+        <ul>
+            <li><strong>การเข้าถึง</strong>: แอปขอสิทธิ์ใช้เฉพาะโฟลเดอร์ซ่อนของตัวเองใน Google Drive ของคุณ (<code>drive.appdata</code>) และมองไม่เห็นไฟล์อื่น</li>
+            <li><strong>บัญชี Google</strong>: แอปอ่านที่อยู่อีเมลของบัญชีที่คุณเชื่อมต่อ และเก็บไว้ในเครื่องเท่านั้น เพื่อแสดงว่าเชื่อมต่อบัญชีใดและใช้บัญชีเดิมในครั้งต่อไป ถ้าเปลี่ยนบัญชี แอปจะจำที่อยู่อีเมลเดิมไว้ในเครื่องด้วยจนกว่าจะยกเลิกการเชื่อมต่อ แอปไม่เห็นรหัสผ่าน Google ของคุณ</li>
+            <li><strong>การใช้</strong>: ใช้ข้อมูลจากบัญชี Google สำหรับ Cloud Sync เท่านั้น ไม่ขาย ไม่ใช้เพื่อโฆษณา เราไม่อ่าน และไม่ส่งต่อให้ผู้อื่น</li>
+            <li><strong>การส่งข้อมูล</strong>: การเชื่อมต่อกับ Google เข้ารหัสด้วย HTTPS และ Google ดูแลข้อมูลที่เก็บไว้ตาม<a href="https://policies.google.com/privacy">นโยบายความเป็นส่วนตัวของ Google</a></li>
+        </ul>
+        <p>การใช้และการส่งต่อข้อมูลที่ QuickNote ได้รับจาก Google API เป็นไปตาม <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> รวมถึงข้อกำหนด Limited Use</p>
+
+        <h3>WebDAV</h3>
+        <ul>
+            <li>ที่อยู่เซิร์ฟเวอร์และชื่อผู้ใช้เก็บอยู่ในเครื่อง ส่วนรหัสผ่านเก็บในเครื่องแบบเข้ารหัส ข้อมูลเหล่านี้ส่งไปยังเซิร์ฟเวอร์ของคุณเท่านั้น</li>
+            <li>การเชื่อมต่อจะเข้ารหัสถ้าที่อยู่ขึ้นต้นด้วย <code>https://</code> ถ้าเลือกใช้ <code>http://</code> คนอื่นในเครือข่ายอาจอ่านรหัสผ่านและโน้ตได้ แอปจะเตือนเรื่องนี้</li>
+            <li>ผู้ดูแลเซิร์ฟเวอร์เป็นผู้รับผิดชอบข้อมูลที่เก็บอยู่ที่นั่น</li>
+        </ul>
+
+        <h2>การซื้อ Cloud Sync</h2>
+        <p>Google Play เป็นผู้รับชำระเงิน เราไม่ได้รับข้อมูลบัตรของคุณ แอปถาม Google Play ว่าคุณซื้อ Cloud Sync แล้วหรือไม่ และจำคำตอบไว้ในเครื่อง เช่นเดียวกับผู้ขายทุกรายบน Google Play เราเห็นข้อมูลคำสั่งซื้อที่ Google แสดงในบัญชีนักพัฒนา เช่น หมายเลขคำสั่งซื้อ วันที่ ราคา และประเทศ</p>
+
+        <h2>การเชื่อมต่ออื่น</h2>
+        <ul>
+            <li><strong>รูปภาพและลิงก์จากเว็บ</strong>: ถ้าโน้ตมีรูปจากเว็บ แอปจะโหลดรูปจากเว็บไซต์นั้น ส่วนลิงก์จะเปิดในเบราว์เซอร์ เว็บไซต์เหล่านั้นเห็น IP address ของคุณได้ เหมือนการเข้าเว็บทั่วไป</li>
+            <li><strong>การแชร์และไฟล์สำรอง</strong>: เมื่อคุณแชร์โน้ตหรือบันทึกไฟล์สำรอง ข้อมูลจะไปยังแอปหรือที่เก็บที่คุณเลือก ไฟล์สำรองไม่ได้เข้ารหัส</li>
+            <li><strong>รูปภาพและไฟล์</strong>: แอปได้รับเฉพาะรูปและไฟล์ที่คุณเลือก</li>
+            <li><strong>สถิติจาก Google Play</strong>: ถ้าเครื่องของคุณตั้งค่าให้ส่งข้อมูลการใช้งานและการวินิจฉัยให้ Google เราอาจเห็นรายงานแอปขัดข้องและสถิติที่ไม่ระบุตัวคุณ</li>
+        </ul>
+
+        <h2>การเก็บและลบข้อมูล</h2>
+        <ul>
+            <li><strong>ในเครื่อง</strong>: ข้อมูลอยู่จนกว่าคุณจะลบหรือถอนการติดตั้งแอป MarkDown notes ที่ลบแล้วจะอยู่ในโฟลเดอร์ถังขยะที่ซ่อนไว้ในเครื่อง จนกว่าจะถอนการติดตั้งหรือล้างข้อมูลแอป</li>
+            <li><strong>ใน Cloud Sync</strong>: เมื่อคุณลบรายการใด การซิงค์ครั้งถัดไปจะบันทึกว่ารายการนั้นถูกลบ เนื้อหาที่ไม่ใช้แล้วจะถูกลบในการซิงค์ภายหลัง เมื่อผ่านไปอย่างน้อย 30 วัน ส่วนบันทึกการลบจะยังเก็บไว้ และสำหรับ MarkDown notes จะมีชื่อไฟล์อยู่ด้วย</li>
+            <li><strong>ลบทั้งหมดใน Google Drive</strong>: ที่ <a href="https://drive.google.com">drive.google.com</a> เปิด Settings → Manage apps หา QuickNote แล้วลบข้อมูลที่ซ่อนไว้ของแอป และยกเลิกสิทธิ์ของแอปได้ใน<a href="https://myaccount.google.com/connections">บัญชี Google</a></li>
+            <li><strong>ลบทั้งหมดในเซิร์ฟเวอร์ WebDAV</strong>: ลบโฟลเดอร์ <code>QuickNote</code> บนเซิร์ฟเวอร์</li>
+        </ul>
+        <p>ควรยกเลิกการเชื่อมต่อ Cloud Sync ในทุกเครื่องก่อน ไม่อย่างนั้นเครื่องจะอัปโหลดข้อมูลกลับขึ้นไปอีก เราไม่มีสำเนาโน้ตของคุณ จึงลบหรือกู้คืนให้ไม่ได้</p>
+
+        <h2>เด็ก</h2>
+        <p>QuickNote เป็นแอปจดโน้ตทั่วไป เราไม่เก็บข้อมูลส่วนบุคคลของผู้ใดโดยรู้ตัว รวมถึงเด็ก</p>
+
+        <h2>การเปลี่ยนแปลงนโยบาย</h2>
+        <p>เราจะเผยแพร่การเปลี่ยนแปลงในหน้านี้ และปรับวันที่ด้านบน</p>
+
+        <h2>ติดต่อ</h2>
+        <p>คำถามเรื่องความเป็นส่วนตัว: <a href="mailto:monchai68@gmail.com">monchai68@gmail.com</a> ถ้าคุณเขียนถึงเรา เราจะใช้อีเมลและข้อความของคุณเพื่อตอบกลับเท่านั้น และจะลบให้ถ้าคุณขอ</p>
+    </article>
+</main>
+</body>
+</html>
